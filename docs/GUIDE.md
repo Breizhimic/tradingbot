@@ -647,7 +647,7 @@ pour votre compte*.
 
 L'authentification se fait entièrement dans IB Gateway, que tu lances et
 connectes à la main. Le bot se contente d'ouvrir une connexion locale vers
-`127.0.0.1:7497` — une socket sur ta propre machine, sans mot de passe,
+`127.0.0.1:7497` — un socket sur ta propre machine, sans mot de passe,
 inaccessible depuis l'extérieur.
 
 Si un jour tu vois un code qui demande tes identifiants IBKR en clair,
